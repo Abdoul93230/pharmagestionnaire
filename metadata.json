@@ -1,0 +1,5 @@
+{
+  "name": "MyPharmaGestionnaire",
+  "description": "Une solution complete de gestion de pharmacie avec gestion des stocks, point de vente (POS) et analyses..",
+  "requestFramePermissions": []
+}
